@@ -1,0 +1,34 @@
+{
+ "upload_type": "software",
+ "title": "wideprior plan v6: pre-registered Gaia DR4 wide-binary test of gravity (freeze prereg-v6)",
+ "creators": [
+  {
+   "name": "Vats, Jagrit"
+  }
+ ],
+ "description": "<p>Pre-registration (plan v6) of a wide-binary test of Newtonian versus MOND-like gravity with Gaia Data Release 4, frozen on 2026-11-28 (06:30 UTC), before the DR4 release (2026-12-02). The archive is the git tree at tag <code>prereg-v6</code> (commit f07cee6f2ae444f7bf322d324135f25fef9b52e8). It contains the plan (<code>PREREG_V6.md</code>), the plan v5 text it builds on (<code>PREREG.md</code>), the deviations log, the DR3 and DR4 configurations and the complete analysis code.</p><p><code>FREEZE_MANIFEST_V6.json</code> lists SHA-256 hashes (after CRLF to LF normalisation) of 170 files, the plan and mock hashes of the two v6 configurations and three code hashes. Their combined hash is freeze_sha256 = 7a8749ce344c30bf6199cf1dde5400eee19cfa0bfedb59114918d882309c7248.</p><p>Plan v6 is a second, separately pre-registered analysis beside plan v5. It keeps v5's data, cuts, forward model and priors and changes three things, each motivated by calibration mocks: pooling of four Monte Carlo draw sets per fit, a single calibrated decision rule with gross-failure vetoes, and additional bins with a machine-readable likelihood export. Gaia DR3 results were known when v6 was designed; DR4 is the blind test. Verification: <code>wideprior verify-v6</code>.</p>",
+ "version": "prereg-v6",
+ "publication_date": "2026-11-30",
+ "access_right": "open",
+ "license": "cc-by-4.0",
+ "keywords": [
+  "Gaia DR4",
+  "Gaia DR3",
+  "wide binaries",
+  "modified gravity",
+  "MOND",
+  "Newtonian gravity",
+  "pre-registration",
+  "blind analysis",
+  "reproducibility"
+ ],
+ "notes": "freeze_sha256 7a8749ce344c30bf6199cf1dde5400eee19cfa0bfedb59114918d882309c7248; git tag prereg-v6 -> commit f07cee6f2ae444f7bf322d324135f25fef9b52e8; frozen_utc 2026-11-28T06:30:08Z. Files: wideprior-prereg-v6.zip (git archive of the tag), FREEZE_MANIFEST_V6.json, FREEZE_SHA256SUMS_V6.txt, and OpenTimestamps proofs (*.ots) of each.",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/jagritvats/wideprior-prereg-v6",
+   "relation": "isSupplementTo",
+   "resource_type": "software",
+   "scheme": "url"
+  }
+ ]
+}
